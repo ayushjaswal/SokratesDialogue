@@ -1,0 +1,17 @@
+huggingface_hub
+transformers
+langchain
+langchain-community
+pymupdf
+peft
+bitsandbytes
+chromadb
+ipykernel
+langchain-text-splitters
+pymupdf4llm
+langchain-community
+langgraph
+bs4
+sentence-transformers
+openai
+gradio
